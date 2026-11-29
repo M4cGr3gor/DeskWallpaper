@@ -4,6 +4,10 @@ Gestor de fondos de escritorio para Windows 11 con **varios monitores**. Sirve p
 
 Pensado para usarlo con calma de vez en cuando: lo abres, cambias los fondos y lo cierras. Windows conserva los fondos por sí solo, así que no hace falta que el programa quede abierto (salvo el pequeño ayudante de los fondos animados).
 
+**Descarga:** la versión lista para usar está en [Releases](https://github.com/M4cGr3gor/DeskWallpaper/releases/latest).
+
+![Ventana principal: lienzo con tres monitores, biblioteca de panorámicas y panel de encuadre](docs/screenshots/main-window.png)
+
 ## Funciones
 
 **Lienzo y zonas**
